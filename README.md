@@ -148,14 +148,16 @@ This work is distributed for educational purposes and without any profit motive.
 This work relies on the following technologies and libraries: 
 
  - [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
- - [7Zip](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
+ - [7-Zip](https://www.7-zip.org/) by Igor Pavlov — this application uses parts of 7-Zip, which is licensed primarily under the [GNU LGPL](https://www.7-zip.org/license.txt). Source code is available from the official 7-Zip website.
  - [CButtonLib](https://www.codeproject.com/Articles/26622/Custom-Button-Control-with-Gradient-Colors-and-Ext)
  - [gLabel](https://www.codeproject.com/Articles/95399/gLabel-Custom-Label-with-Special-Effects-VB-NET)
  - [Ookii Dialogs](https://www.ookii.org/software/dialogs/)
- - [RAR (from RarLabs)](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
+ - [PowerISO](https://www.poweriso.com/) by Power Software Ltd.
+ - ProgBarPlus (`ProgBar.dll`) — extended Windows Forms progress bar control.
+ - [RAR / WinRAR](https://www.rarlab.com/) by Eugene Roshal and RARLAB.
  - [TextBoxHint](https://www.codeproject.com/Articles/33988/TextBoxHint)
  - [The Grouper - A Custom Groupbox Control](https://www.codeproject.com/Articles/12421/The-Grouper-A-Custom-Groupbox-Control)
- - [Windows API Code Pack 1.1](https://github.com/aybe/Windows-API-Code-Pack-1.1)
+ - [Windows API Code Pack 1.1](https://github.com/contre/Windows-API-Code-Pack-1.1) — originally developed by Microsoft; this project references the [Microsoft-WindowsAPICodePack-Shell](https://www.nuget.org/packages/Microsoft-WindowsAPICodePack-Shell/1.1.5) package.
 
 ## ⚠️ Disclaimer
 
